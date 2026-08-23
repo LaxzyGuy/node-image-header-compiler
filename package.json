@@ -1,0 +1,6 @@
+{
+  "name": "node-image-header-compiler",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/reader.js"
+}
